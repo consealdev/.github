@@ -55,14 +55,14 @@ says conseal enforces. For example:
 
 What the threat model lists as relied on, or not protected against:
 
-- a script running in the app's origin, including XSS (§11.1)
-- a compromised server that serves the app's own code (§11.2)
-- side channels against the browser's crypto (§11.3), and key bytes in
-  JavaScript memory (§11.4)
-- weak passphrases (§11.5), and losing or exposing the Secret Key or the
-  recovery phrase (§11.6, §11.7)
-- what the server learns about who syncs what, and when (§10)
-- an app that breaks a caller assumption (§12), such as approving a join
+- a script running in the app's origin, including XSS (§13.1)
+- a compromised server that serves the app's own code (§13.2)
+- side channels against the browser's crypto (§13.3), and key bytes in
+  JavaScript memory (§13.4)
+- weak passphrases (§13.5), and losing or exposing the Secret Key or the
+  recovery phrase (§13.6, §13.7)
+- what the server learns about who syncs what, and when (§12)
+- an app that breaks a caller assumption (§14), such as approving a join
   without the user comparing the codes
 - features not yet built
 
