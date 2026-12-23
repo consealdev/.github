@@ -28,10 +28,10 @@ Include what you can of:
 
 ## What's covered
 
-- `@consealdev/conseal`: the core (sealing, key wrapping, the circle and
-  channels), sync (`CircleClient` and the join ceremony, `SyncEngine`, records,
-  blobs, export and backup, the identity) and the components (the ceremony
-  screens)
+- `@consealdev/conseal`: the core (sealing, key wrapping, the circle,
+  channels and pairing), sync (`CircleClient` and the join ceremony,
+  `SyncEngine`, records, blobs, export and backup, the identity) and the
+  components (the ceremony screens)
 - `ConsealDev.Conseal`, the .NET backend
 - The spec, where a backend that follows it would be open to an attack
 
