@@ -13,7 +13,7 @@ privately anyway.
 Include what you can of:
 
 - the package and its version: `@consealdev/conseal`, and which entry point, or
-  `ConsealDev.Conseal`
+  `Conseal`
 - what an attacker could do, and what they would need first: control of the
   server, a script in the app's page, a stolen device, or something else
 - the smallest code that shows it
@@ -32,7 +32,7 @@ Include what you can of:
   channels and pairing), sync (`CircleClient` and the join ceremony,
   `SyncEngine`, records, blobs, export and backup, the identity) and the
   components (the ceremony screens)
-- `ConsealDev.Conseal`, the .NET backend
+- `Conseal`, the .NET backend
 - The spec, where a backend that follows it would be open to an attack
 
 A report is in scope when it breaks something the
